@@ -1,0 +1,21 @@
+request_id,request_date,cash_balance,inventory_value,response
+1,2025-04-01,45059.7,4940.299999999999,Request processed for 200 x sheets of A4 glossy paper on 2025-04-01. Stock was insufficient. Reordered 200 units of sheets of A4 glossy paper. Quote: $0.00. Order ID: 21.
+2,2025-04-03,45059.7,4940.299999999999,Request processed for 500 x sheets of colorful poster paper on 2025-04-03. Stock was insufficient. Reordered 500 units of sheets of colorful poster paper. Quote: $0.00. Order ID: 23.
+3,2025-04-04,45059.7,4940.299999999999,Could not parse item and quantity from request.
+4,2025-04-05,45059.7,4940.299999999999,Request processed for 500 x sheets of high-quality on 2025-04-05. Stock was insufficient. Reordered 500 units of sheets of high-quality. Quote: $0.00. Order ID: 25.
+5,2025-04-05,45059.7,4940.299999999999,Request processed for 500 x sheets of 8 on 2025-04-05. Stock was insufficient. Reordered 500 units of sheets of 8. Quote: $0.00. Order ID: 27.
+6,2025-04-06,45059.7,4940.299999999999,Request processed for 500 x sheets of colorful construction paper on 2025-04-06. Stock was insufficient. Reordered 500 units of sheets of colorful construction paper. Quote: $0.00. Order ID: 29.
+7,2025-04-07,45059.7,4940.299999999999,Request processed for 500 x sheets of glossy A4 paper on 2025-04-07. Stock was insufficient. Reordered 500 units of sheets of glossy A4 paper. Quote: $0.00. Order ID: 31.
+8,2025-04-07,45059.7,4940.299999999999,Request processed for 500 x sheets of A4 glossy paper on 2025-04-07. Stock was insufficient. Reordered 500 units of sheets of A4 glossy paper. Quote: $0.00. Order ID: 33.
+9,2025-04-07,45059.7,4940.299999999999,Request processed for 200 x sheets of A4 white printer paper on 2025-04-07. Stock was insufficient. Reordered 200 units of sheets of A4 white printer paper. Quote: $0.00. Order ID: 35.
+13,2025-04-08,45059.7,4940.299999999999,Request processed for 500 x sheets of A4 printing paper and 200 sheets of cardstock for our upcoming gathering on 2025-04-08. Stock was insufficient. Reordered 500 units of sheets of A4 printing paper and 200 sheets of cardstock for our upcoming gathering. Quote: $0.00. Order ID: 37.
+12,2025-04-08,45059.7,4940.299999999999,Request processed for 200 x sheets of colorful cardstock on 2025-04-08. Stock was insufficient. Reordered 200 units of sheets of colorful cardstock. Quote: $0.00. Order ID: 39.
+10,2025-04-08,45059.7,4940.299999999999,Request processed for 500 x sheets of high-quality glossy paper and 300 sheets of sturdy cardstock for our upcoming show on 2025-04-08. Stock was insufficient. Reordered 500 units of sheets of high-quality glossy paper and 300 sheets of sturdy cardstock for our upcoming show. Quote: $0.00. Order ID: 41.
+11,2025-04-08,45059.7,4940.299999999999,Request processed for 500 x sheets of A3 glossy paper and 300 sheets of A4 matte paper for our exhibition on 2025-04-08. Stock was insufficient. Reordered 500 units of sheets of A3 glossy paper and 300 sheets of A4 matte paper for our exhibition. Quote: $0.00. Order ID: 43.
+14,2025-04-09,45059.7,4940.299999999999,Could not parse item and quantity from request.
+15,2025-04-12,45059.7,4940.299999999999,Could not parse item and quantity from request.
+16,2025-04-13,45059.7,4940.299999999999,Request processed for 500 x sheets of A4 printer paper on 2025-04-13. Stock was insufficient. Reordered 500 units of sheets of A4 printer paper. Quote: $0.00. Order ID: 45.
+17,2025-04-14,45059.7,4940.299999999999,Request processed for 1000 x sheets of A4 white printer paper on 2025-04-14. Stock was insufficient. Reordered 1000 units of sheets of A4 white printer paper. Quote: $0.00. Order ID: 47.
+18,2025-04-14,45059.7,4940.299999999999,Request processed for 500 x sheets of high-quality white cardstock on 2025-04-14. Stock was insufficient. Reordered 500 units of sheets of high-quality white cardstock. Quote: $0.00. Order ID: 49.
+19,2025-04-15,45059.7,4940.299999999999,Request processed for 2000 x sheets of A4 glossy paper on 2025-04-15. Stock was insufficient. Reordered 2000 units of sheets of A4 glossy paper. Quote: $0.00. Order ID: 51.
+20,2025-04-17,45059.7,4940.299999999999,Could not parse item and quantity from request.
